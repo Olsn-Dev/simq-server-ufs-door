@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "id": "de9b56ac534cd958383c1a5c93f26d87",
+  "salt": "dHmEfY6NRPsxso3aTCkA2w",
+  "kdf": {
+    "m": 65536,
+    "t": 3,
+    "p": 1
+  },
+  "public_key": "3in5LjISLYL2X6Vm_jeNx3RQTx1LDmuZVC82Cp_qjwU",
+  "role": "admin",
+  "sealed": {
+    "eph": "435b7rf9EpXxRpV9HsS_cxuvirLHHWeAhnN5VNhXfBo",
+    "nonce": "lspspXS7Dwu9kncH6mSDvaDKfmIdUez0",
+    "ct": "Y919lz_0qc1C6R7u3yGnmFsaDU-PViw6L_Z_XsClt3w4HIXKfkxoO_UIbNlGVcFIk6E-K6VfYzpTnZcd1ERs78DmNOhW4BIJxEx_q0O8sslJFMxqZVmkncQ4kMIZmFlD4iSWdHuL1XrY09A-OX1DwrenNnpNTHJitZ1g1_xxN2zIDp4s2i4"
+  },
+  "label": {
+    "nonce": "YOrMBpJyl-VPUSembzyBhJ9zdFEoPpn4",
+    "ct": "EPkyifer3MXlISXOizxuVc6kK2VrHwuibuphcXDgXa_xYrvSKMyK2tWGNuIAEZFNUEohq6HPaUcL92k55Nm0aktvvvhVy3rSLodT5tU"
+  },
+  "added_at": 1796224696583
+}
